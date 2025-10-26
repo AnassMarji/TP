@@ -1,0 +1,10 @@
+Client [CodeClient=C1, NomClient=Soukaina, AdrClient=Casa, TelClient=0611223344, NombreCommandes=1]
+  Commandes:
+    Commande [NumCommande=2, DateCommande=26/10/2025 12:32, NomFournisseur=Fournisseur B]
+-----
+Client [CodeClient=C2, NomClient=Imane, AdrClient=Fès, TelClient=0677889900, NombreCommandes=1]
+  Commandes:
+    Commande [NumCommande=3, DateCommande=26/10/2025 12:32, NomFournisseur=Fournisseur C]
+-----
+ClientFidel [CodeFidelite=FID123, TauxReduction=10.0, Client [CodeClient=C3, NomClient=Youssef, AdrClient=Rabat, TelClient=0655667788, NombreCommandes=0]]
+-----
